@@ -1,0 +1,10 @@
+name: thiings_image_search
+description: Search thiings.co for images by text query (Dart SDK)
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  http: ^1.2.0
+  html: ^0.15.4
